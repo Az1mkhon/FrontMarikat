@@ -1,0 +1,234 @@
+.wishlist {
+  margin: 150px 0;
+  padding: 0 1rem;
+}
+.wishlist .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.wishlist h1,
+h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.wishlist .cart-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.wishlist .products-list {
+  flex: 1;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.wishlist .chosen-products {
+  width: 380px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 20px;
+  height: fit-content;
+}
+
+.wishlist .cart-container .product-card {
+  display: flex;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.wishlist .cart-container .product-card:last-child {
+  border-bottom: none;
+}
+
+.wishlist .cart-container .product-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.wishlist .cart-container .product-details {
+  flex: 1;
+  margin-left: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.wishlist .cart-container .product-info {
+  flex: 1;
+}
+
+.wishlist .cart-container .product-name {
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.wishlist .cart-container .product-description {
+  color: #666;
+  font-size: 14px;
+}
+
+.wishlist .product-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.wishlist .delete-button {
+  background: none;
+  border: none;
+  color: #999;
+  cursor: pointer;
+}
+
+.wishlist .price {
+  font-weight: 500;
+}
+
+.wishlist .quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.wishlist .quantity-button {
+  width: 24px;
+  height: 24px;
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.wishlist .summary {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.wishlist .next-button {
+  width: 80%;
+  padding: 12px;
+  margin: 0 auto;
+  display: block;
+  background-color: rgba(169, 140, 115, 1);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.wishlist .next-button:hover {
+  background-color: #9e8a76;
+}
+/* RECOMMEND */
+.recommended h1,
+h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.recommended {
+  padding: 0 3rem;
+}
+
+.wishlist .back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #333;
+  text-decoration: none;
+  margin-bottom: 30px;
+}
+
+.wishlist .back-link::before {
+  content: "←";
+  margin-right: 4px;
+}
+
+.wishlist .product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.wishlist .product-grid .product-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.wishlist .product-grid .product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.wishlist .product-grid .product-card img {
+  width: 294px;
+  height: 214px;
+  object-fit: cover;
+  margin-bottom: 16px;
+}
+
+.wishlist .product-grid .product-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.wishlist .product-grid .product-description {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.wishlist .product-grid .product-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.wishlist .product-grid .product-price {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  display: flex;
+  align-items: center;
+}
+
+.wishlist .product-grid .price-tag {
+  margin-right: 5px;
+}
+
+.wishlist .product-grid .add-to-cart {
+  background: none;
+  border: none;
+  color: #000;
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+}
+
+.wishlist .product-grid .cart-icon {
+  width: 18px;
+  height: 18px;
+}

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marikat</title>
+    <link rel="icon" type="image/png" href="../assets/images/logo_icon.png" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/check.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="/index.html" class="logo">
+        <img src="../assets/images/Marikat.logo.png" alt="" />
+      </a>
+
+      <nav class="nav">
+        <a href="/index.html" class="nav-link">Home</a>
+        <a href="../my_websites/products.html" class="nav-link">Products</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="actions">
+        <button
+          onclick="window.location.href='../my_websites/products.html'"
+          class="icon-button"
+        >
+          <span class="search-icon"> </span>
+        </button>
+        <button
+          onclick="window.location.href='../my_websites/wishlist.html'"
+          class="icon-button"
+        >
+          <span class="cart-icon"> </span>
+        </button>
+      </div>
+    </header>
+    <section class="check">
+      <h1>Order processing</h1>
+
+      <div class="order-container">
+        <div class="customer-info">
+          <h2 class="form-title">Customer info:</h2>
+          <form>
+            <div class="form-row">
+              <div class="form-group">
+                <label>First name:</label>
+                <input id="first-name" type="text" required />
+              </div>
+              <div class="form-group">
+                <label>Last name:</label>
+                <input id="last-name" type="text" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Phone number:</label>
+                <input type="tel" required />
+              </div>
+              <div class="form-group">
+                <label>Email address:</label>
+                <input type="email" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Enter your address:</label>
+              <textarea required></textarea>
+            </div>
+
+            <p class="note">
+              *We will contact you shortly via email or WhatsApp at the number
+              you provided to confirm your order details and preferred payment
+              method.
+            </p>
+
+            <p class="thank-you">Thank you for your order!</p>
+          </form>
+        </div>
+
+        <div class="chosen-products">
+          <h2 class="form-title">Chosen Products</h2>
+          <div class="products-summary">
+            <span>Products (3):</span>
+            <span>66.64 $</span>
+          </div>
+          <button class="send-button">Send</button>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footer-logo">
+        <img src="..//assets/images/Marikat.logo.png" alt="Marikat Logo" />
+      </div>
+
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Reach us</h3>
+          <ul class="contact-info">
+            <li>
+              <div class="icon-circle">
+                <div class="icon">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <a href="tel:+998903501309">+99890 350 13 09</a>
+            </li>
+            <li>
+              <div class="icon-circle">
+                <div class="icon">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                    />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </div>
+              </div>
+              <a href="mailto:marikat.uzbekistan@gmail.com"
+                >marikat.uzbekistan@gmail.com</a
+              >
+            </li>
+            <li>
+              <div class="icon-circle">
+                <div class="icon">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+              </div>
+              <div class="address">
+                Turkiston street 109, Margilan, <br />
+                Fergana Region, Uzbekistan
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Company</h3>
+          <ul class="company-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="../my_websites/products.html">Products</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>2024 All rights reserved</p>
+      </div>
+    </footer>
+    <script src="/js/order.js"></script>
+  </body>
+</html>
